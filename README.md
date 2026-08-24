@@ -1,25 +1,8 @@
 # Hey there!
 
-I'm **Diogo Rafael Silva**, a Backend Developer specializing in **Oracle PL/SQL** and **batch processing** in critical financial systems. Currently @ **Closer Consulting** (allocated to **Novo Banco**).
+I'm **Diogo Rafael Silva**, a Backend Developer specializing in **Oracle PL/SQL**.
 
 When I'm not building stored procedures and orchestrating batch jobs, I'm working on web projects, tools and maintaining a homelab that's perpetually "under construction".
-
----
-
-## Experience
-
-**Developer @ Closer Consulting** _(Aug 2025 - Present)_
-- Allocated to Novo Banco · Backend development in core financial systems
-- Oracle PL/SQL development, optimization & maintenance
-- Batch process implementation & orchestration via Control-M
-- Data modeling with Slowly Changing Dimensions (SCD Type 2)
-- Unix/Linux shell scripting & automation
-
-**Database Analyst / System Support @ Aubay Portugal** _(Mar 2022 - Jul 2025)_
-- Allocated to NOS SGPS · Technical support for core telecom systems
-- Oracle SQL query development & optimization for operational reporting
-- Incident analysis & troubleshooting in Unix/Linux environments
-- Data consistency validation & quality assurance
 
 ---
 
