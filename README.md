@@ -1,46 +1,38 @@
-# Hey there!
+# Diogo Rafael Silva
 
-I'm **Diogo Rafael Silva**, a Backend Developer specializing in **Oracle PL/SQL**.
+<p>
+  <img src="https://img.shields.io/badge/Backend%20Developer-6B5744?style=flat-square&labelColor=E8DDC8" alt="Backend Developer">
+  <img src="https://img.shields.io/badge/Portugal-C29B62?style=flat-square&labelColor=F1E9DA" alt="Portugal">
+</p>
 
-When I'm not building stored procedures and orchestrating batch jobs, I'm working on web projects, tools and maintaining a homelab that's perpetually "under construction".
+Trabalho sobretudo com sistemas de dados e processos de backend: Oracle PL/SQL, integrações, ETL e automação de tarefas batch. Fora desse contexto, gosto de construir ferramentas web pequenas, úteis e bem mantidas, e de continuar a afinar o homelab.
 
----
+## Em que trabalho
 
-## Tech Stack
+- **Dados e backend:** Oracle PL/SQL, Control-M, processamento batch e integrações ETL.
+- **Infraestrutura:** Linux/Unix, shell scripting, Docker, Nginx Proxy Manager e Pi-hole.
+- **Web:** JavaScript, React, Vite, Cloudflare Pages e Cloudflare Workers.
 
-**Backend:** Oracle PL/SQL · Control-M · Batch Processing · ETL/Data Integration  
-**Infrastructure:** Linux/Unix · Shell Scripting · Docker · Nginx Proxy Manager · Pi-hole  
-**Frontend:** HTML · CSS · JavaScript · React · Vite  
-**Platforms:** Cloudflare · Cloudflare Pages · Cloudflare Workers  
-**Tools:** Git · GitHub · Wrangler
-
----
-
-## Projects
+## Projetos
 
 ### [diogorafael.com](https://diogorafael.com)
-Personal portfolio site. Dark minimalist design built with vanilla HTML/CSS/JS. Deployed via Cloudflare Pages.
+O meu portefólio pessoal. Um site simples, feito com HTML, CSS e JavaScript e publicado no Cloudflare Pages.
 
 ### [InfoPT](https://diogorafael20.github.io/infopt/)
-Portuguese news aggregator with backend API, web app, and mobile app. Real-time news from multiple sources — Portugal, International, Sports, Finance.
+Agregador de notícias portuguesas com API, aplicação web e aplicação mobile. Reúne fontes nacionais, internacionais, desporto e finanças.
 
 ### [comparador.pt](https://comparadorpt.pages.dev)
-Neutral price comparison tool for domestic costs in Portugal (fuel, telecom, electricity, banking). Built with Vite + React on Cloudflare Pages Functions.
+Ferramenta de comparação de despesas domésticas em Portugal: combustíveis, telecomunicações, eletricidade e banca.
 
 ### [CARM Medical Concept](https://carmmedicalconcept.com)
-Institutional website for medical clinic in Porto. Single-file Cloudflare Worker. DNS & email infrastructure via Cloudflare.
+Website institucional para uma clínica no Porto, construído e alojado com Cloudflare Workers. Inclui também a infraestrutura de DNS e email.
 
-### [Self-hosting & Homelab](https://github.com/diogorafael20)
-Multiple machines & OS — reverse proxy with Docker + Nginx Proxy Manager, Pi-hole, media stack (Jellyfin + *arr suite).
+## Outros interesses
 
----
+Homelab, self-hosting, observabilidade, automação de infraestrutura e ferramentas open source. O laboratório em casa está sempre em evolução, com reverse proxy, serviços multimédia e monitorização.
 
-## Links
+## Contacto
 
-- **Website:** [diogorafael.com](https://diogorafael.com)
-- **LinkedIn:** [linkedin.com/in/diogosilva20](https://linkedin.com/in/diogosilva20)
-- **Email:** [diogorafael212@gmail.com](mailto:diogorafael212@gmail.com)
-
----
-
-*Interests: Backend architecture · Data quality · Infrastructure automation · Open-source tooling*
+- [diogorafael.com](https://diogorafael.com)
+- [LinkedIn](https://linkedin.com/in/diogosilva20)
+- [diogorafael212@gmail.com](mailto:diogorafael212@gmail.com)
