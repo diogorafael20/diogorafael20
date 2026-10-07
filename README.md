@@ -5,12 +5,12 @@
   <img src="https://img.shields.io/badge/Portugal-C29B62?style=flat-square&labelColor=F1E9DA" alt="Portugal">
 </p>
 
-Trabalho sobretudo com sistemas de dados e processos de backend: Oracle PL/SQL, integrações, ETL e automação de tarefas batch. Fora desse contexto, gosto de construir ferramentas web pequenas, úteis e bem mantidas, e de continuar a afinar o homelab.
+Trabalho sobretudo com sistemas de dados e processos de backend: Oracle PL/SQL, integrações, ETL e automação de tarefas batch. Fora desse contexto, gosto de construir ferramentas web pequenas, úteis e de afinar o homelab.
 
 ## Em que trabalho
 
 - **Dados e backend:** Oracle PL/SQL, Control-M, processamento batch e integrações ETL.
-- **Infraestrutura:** Linux/Unix, shell scripting, Docker, Nginx Proxy Manager e Pi-hole.
+- **Infraestrutura:** Linux/Unix, shell scripting, Docker, Nginx Proxy Manager
 - **Web:** JavaScript, React, Vite, Cloudflare Pages e Cloudflare Workers.
 
 ## Projetos
