@@ -35,4 +35,3 @@ Homelab, self-hosting, observabilidade, automação de infraestrutura e ferramen
 
 - [diogorafael.com](https://diogorafael.com)
 - [LinkedIn](https://linkedin.com/in/diogosilva20)
-- [diogorafael212@gmail.com](mailto:diogorafael212@gmail.com)
