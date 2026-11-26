@@ -18,8 +18,8 @@ Trabalho sobretudo com sistemas de dados e processos de backend: Oracle PL/SQL, 
 ### [diogorafael.com](https://diogorafael.com)
 O meu portefólio pessoal. Um site simples, feito com HTML, CSS e JavaScript e publicado no Cloudflare Pages.
 
-### [InfoPT](https://diogorafael20.github.io/infopt/) - Minimalist
-Agregador de notícias portuguesas com API, aplicação web e aplicação mobile. Reúne fontes nacionais, internacionais, desporto e finanças.
+### [InfoPT](https://diogorafael20.github.io/infopt/) - RSS Style
+Agregador de notícias portuguesas reúne fontes nacionais, internacionais, desporto e finanças.
 
 ### [comparador.pt](https://comparadorpt.pages.dev) - Ongoing Project
 Ferramenta de comparação de despesas domésticas em Portugal: combustíveis, telecomunicações, eletricidade e banca.
